@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:14:08.760Z",
+  "generated_at": "2026-12-18T02:42:25.419Z",
   "items": {
     "problem:1127": {
       "kind": "problem",
@@ -39,6 +39,19 @@
       "last_pushed_at": "2026-12-18T02:14:05.938Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:1131": {
+      "kind": "problem",
+      "id": "1131",
+      "title": "Clean a Messy Dataset: Dedup, Standardize, Impute",
+      "difficulty": "medium",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/1131",
+      "path": "problems/1131-clean-a-messy-dataset-dedup-standardize-impute",
+      "first_solved_at": "2026-12-18T02:42:24.790Z",
+      "last_pushed_at": "2026-12-18T02:42:24.790Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
