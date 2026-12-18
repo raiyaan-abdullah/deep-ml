@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:48:56.232Z",
+  "generated_at": "2026-12-18T01:52:22.769Z",
   "items": {
     "problem:1127": {
       "kind": "problem",
@@ -23,9 +23,9 @@
       "url": "https://www.deep-ml.com/problems/1128",
       "path": "problems/1128-handle-missing-data-in-pandas-dropna-fillna",
       "first_solved_at": "2026-12-18T01:48:54.836Z",
-      "last_pushed_at": "2026-12-18T01:48:54.836Z",
+      "last_pushed_at": "2026-12-18T01:52:22.080Z",
       "language": "python",
-      "lines": 17
+      "lines": 30
     }
   }
 }
