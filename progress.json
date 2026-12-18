@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:24:45.727Z",
+  "generated_at": "2026-12-18T21:33:38.408Z",
   "items": {
     "problem:1127": {
       "kind": "problem",
@@ -117,6 +117,19 @@
       "last_pushed_at": "2026-12-18T08:24:42.916Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:1463": {
+      "kind": "problem",
+      "id": "1463",
+      "title": "Cumulative Percentage of Scores by Bucket Within Each Grade",
+      "difficulty": "medium",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/1463",
+      "path": "problems/1463-cumulative-percentage-of-scores-by-bucket-within-each-grade",
+      "first_solved_at": "2026-12-18T21:33:37.153Z",
+      "last_pushed_at": "2026-12-18T21:33:37.153Z",
+      "language": "python",
+      "lines": 31
     }
   }
 }
