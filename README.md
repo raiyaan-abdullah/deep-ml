@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**10** solved · 10 problems · 0 labs · 0 math · 0 intuition
+**11** solved · 11 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -16,6 +16,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [First Look at a Table: Shape, Types, Missing Values and Unique Counts](https://www.deep-ml.com/problems/2319) | easy | 2026-12-18 | [solution](problems/2319-first-look-at-a-table-shape-types-missing-values-and-unique-counts) |
 | [Handle Missing Data in pandas (dropna/fillna)](https://www.deep-ml.com/problems/1128) | easy | 2026-12-18 | [solution](problems/1128-handle-missing-data-in-pandas-dropna-fillna) |
 | [Select Rows and Columns with Boolean Masks](https://www.deep-ml.com/problems/2320) | easy | 2026-12-18 | [solution](problems/2320-select-rows-and-columns-with-boolean-masks) |
+| [Sort a Table and Take the Top Rows per Group](https://www.deep-ml.com/problems/2321) | easy | 2026-12-18 | [solution](problems/2321-sort-a-table-and-take-the-top-rows-per-group) |
 | [Clean a Messy Dataset: Dedup, Standardize, Impute](https://www.deep-ml.com/problems/1131) | medium | 2026-12-18 | [solution](problems/1131-clean-a-messy-dataset-dedup-standardize-impute) |
 | [Cumulative Percentage of Scores by Bucket Within Each Grade](https://www.deep-ml.com/problems/1463) | medium | 2026-12-18 | [solution](problems/1463-cumulative-percentage-of-scores-by-bucket-within-each-grade) |
 | [Filter, Group, and Aggregate a DataFrame (Top-10 by Metric)](https://www.deep-ml.com/problems/1127) | medium | 2026-12-17 | [solution](problems/1127-filter-group-and-aggregate-a-dataframe-top-10-by-metric) |
