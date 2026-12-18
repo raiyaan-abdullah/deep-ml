@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**11** solved · 11 problems · 0 labs · 0 math · 0 intuition
+**12** solved · 12 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Add a Per-Group Average Column with GroupBy Transform](https://www.deep-ml.com/problems/1136) | easy | 2026-12-18 | [solution](problems/1136-add-a-per-group-average-column-with-groupby-transform) |
+| [Add Columns Computed from Other Columns](https://www.deep-ml.com/problems/2322) | easy | 2026-12-18 | [solution](problems/2322-add-columns-computed-from-other-columns) |
 | [First Look at a Table: Shape, Types, Missing Values and Unique Counts](https://www.deep-ml.com/problems/2319) | easy | 2026-12-18 | [solution](problems/2319-first-look-at-a-table-shape-types-missing-values-and-unique-counts) |
 | [Handle Missing Data in pandas (dropna/fillna)](https://www.deep-ml.com/problems/1128) | easy | 2026-12-18 | [solution](problems/1128-handle-missing-data-in-pandas-dropna-fillna) |
 | [Select Rows and Columns with Boolean Masks](https://www.deep-ml.com/problems/2320) | easy | 2026-12-18 | [solution](problems/2320-select-rows-and-columns-with-boolean-masks) |
