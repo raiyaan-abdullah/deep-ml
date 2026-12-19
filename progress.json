@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:42:08.703Z",
+  "generated_at": "2026-12-19T05:42:43.007Z",
   "items": {
     "problem:1127": {
       "kind": "problem",
@@ -192,9 +192,9 @@
       "url": "https://www.deep-ml.com/problems/2325",
       "path": "problems/2325-clean-a-text-column",
       "first_solved_at": "2026-12-19T05:42:07.802Z",
-      "last_pushed_at": "2026-12-19T05:42:07.802Z",
+      "last_pushed_at": "2026-12-19T05:42:42.351Z",
       "language": "python",
-      "lines": 18
+      "lines": 24
     }
   }
 }
